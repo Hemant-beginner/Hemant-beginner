@@ -12,9 +12,9 @@
 
 ## GitHub Stats
 <p align="center">
-<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1E-gIYfiOhUCwFGEbmN8T_3Se70XCPMAN" alt="5 public projects" height="86"/></a>
-<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1J1uOB7IkPo1oewutoapIfo_pvO6ud6-k" alt="3 languages" height="86"/></a>
-<a href="https://github.com/Hemant-beginner/portfolio/commits/main"><img src="https://drive.google.com/uc?export=view&id=1fvbfjeGq827IEJLAmv3CDA93GltUAYvH" alt="Last public push Nov 30" height="86"/></a>
+<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1E-gIYfiOhUCwFGEbmN8T_3Se70XCPMAN" alt="6 public projects" height="86"/></a>
+<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1J1uOB7IkPo1oewutoapIfo_pvO6ud6-k" alt="4 languages" height="86"/></a>
+<a href="https://github.com/Hemant-beginner/portfolio-site/commits/main"><img src="https://drive.google.com/uc?export=view&id=1fvbfjeGq827IEJLAmv3CDA93GltUAYvH" alt="Last public push Dec 13" height="86"/></a>
 <a href="https://github.com/Hemant-beginner/agent-audit-recovery"><img src="https://drive.google.com/uc?export=view&id=1r0Sl71IyqLplTkhyJwL_QTEh0c2BocLd" alt="Tested on real Windows" height="86"/></a>
 </p>
 
@@ -36,11 +36,11 @@
 
 ## Recent Log
 <p align="center">
-<a href="https://github.com/Hemant-beginner/portfolio/commits/main"><img src="https://drive.google.com/uc?export=view&id=1W29OF3O0gfdyhHC83boD4XVBnZ6bGh3c" alt="portfolio updated" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/reference-led-product-website-handoff/commits/main"><img src="https://drive.google.com/uc?export=view&id=1lg_5rVT-UZE-RTDYOhzGJkZD_AvfY6r5" alt="reference-led-product-website-handoff updated" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/edge-cdp-visual-qa/commits/main"><img src="https://drive.google.com/uc?export=view&id=11j9X4iwM8XNqMMfQ-9KbYUvHnigrGFTK" alt="edge-cdp-visual-qa published" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/agent-audit-recovery/commits/main"><img src="https://drive.google.com/uc?export=view&id=1ufZQwkcZm4OLcE-fxIxE9bkfjL53Q3zw" alt="agent-audit-recovery published" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/versioned-workspace-cold-start/commits/main"><img src="https://drive.google.com/uc?export=view&id=1Su8qF_4xCfeIKjfb0QhaNjcxJmYSW6Mf" alt="versioned-workspace-cold-start docs published" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/portfolio-site/commits/main"><img src="https://drive.google.com/uc?export=view&id=1W29OF3O0gfdyhHC83boD4XVBnZ6bGh3c" alt="portfolio-site published" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/portfolio/commits/main"><img src="https://drive.google.com/uc?export=view&id=1lg_5rVT-UZE-RTDYOhzGJkZD_AvfY6r5" alt="portfolio updated" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/reference-led-product-website-handoff/commits/main"><img src="https://drive.google.com/uc?export=view&id=11j9X4iwM8XNqMMfQ-9KbYUvHnigrGFTK" alt="reference-led-product-website-handoff updated" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/edge-cdp-visual-qa/commits/main"><img src="https://drive.google.com/uc?export=view&id=1ufZQwkcZm4OLcE-fxIxE9bkfjL53Q3zw" alt="edge-cdp-visual-qa published" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/agent-audit-recovery/commits/main"><img src="https://drive.google.com/uc?export=view&id=1Su8qF_4xCfeIKjfb0QhaNjcxJmYSW6Mf" alt="agent-audit-recovery published" width="100%"/></a>
 </p>
 
 ## Contribution Activity
