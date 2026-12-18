@@ -20,8 +20,8 @@
 
 ## Things I Built
 <p align="center">
-<a href="https://hemant-portfolio-sikar.vercel.app/"><img src="https://drive.google.com/uc?export=view&id=1_bLgNZaVWyQBWqSnKUJdXxTNceddS8-W" alt="Agent Control" width="49%"/></a>
-<a href="https://hemant-portfolio-sikar.vercel.app/"><img src="https://drive.google.com/uc?export=view&id=1Lq7TIA6IUE46yjnmM0o7cUnmp0cAm2Pd" alt="Skill Manager" width="49%"/></a>
+<a href="https://agent-control-landing-page.vercel.app/"><img src="https://drive.google.com/uc?export=view&id=1_bLgNZaVWyQBWqSnKUJdXxTNceddS8-W" alt="Agent Control" width="49%"/></a>
+<a href="https://skill-manager-landing-page.vercel.app/"><img src="https://drive.google.com/uc?export=view&id=1Lq7TIA6IUE46yjnmM0o7cUnmp0cAm2Pd" alt="Skill Manager" width="49%"/></a>
 <a href="https://hemant-portfolio-sikar.vercel.app/"><img src="https://drive.google.com/uc?export=view&id=1ysCvRMwNgk4kzEYB6Irfsj95-M_g_5_D" alt="Portfolio" width="49%"/></a>
 <a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1UsiW_jSEOYA7_rVroiC9G4oTPfDCVWw6" alt="Others" width="49%"/></a>
 </p>
