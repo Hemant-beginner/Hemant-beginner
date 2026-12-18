@@ -12,9 +12,9 @@
 
 ## GitHub Stats
 <p align="center">
-<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1E-gIYfiOhUCwFGEbmN8T_3Se70XCPMAN" alt="6 public projects" height="86"/></a>
-<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="https://drive.google.com/uc?export=view&id=1J1uOB7IkPo1oewutoapIfo_pvO6ud6-k" alt="4 languages" height="86"/></a>
-<a href="https://github.com/Hemant-beginner/portfolio-site/commits/main"><img src="https://drive.google.com/uc?export=view&id=1fvbfjeGq827IEJLAmv3CDA93GltUAYvH" alt="Last public push Dec 13" height="86"/></a>
+<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="assets/stat-projects.png" alt="14 public projects" height="86"/></a>
+<a href="https://github.com/Hemant-beginner?tab=repositories"><img src="assets/stat-languages.png" alt="7 languages" height="86"/></a>
+<a href="https://github.com/Hemant-beginner/skill-manager-landing-page/commits/main"><img src="assets/stat-push.png" alt="Last public push Dec 16" height="86"/></a>
 <a href="https://github.com/Hemant-beginner/agent-audit-recovery"><img src="https://drive.google.com/uc?export=view&id=1r0Sl71IyqLplTkhyJwL_QTEh0c2BocLd" alt="Tested on real Windows" height="86"/></a>
 </p>
 
@@ -36,15 +36,15 @@
 
 ## Recent Log
 <p align="center">
-<a href="https://github.com/Hemant-beginner/portfolio-site/commits/main"><img src="https://drive.google.com/uc?export=view&id=1W29OF3O0gfdyhHC83boD4XVBnZ6bGh3c" alt="portfolio-site published" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/portfolio/commits/main"><img src="https://drive.google.com/uc?export=view&id=1lg_5rVT-UZE-RTDYOhzGJkZD_AvfY6r5" alt="portfolio updated" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/reference-led-product-website-handoff/commits/main"><img src="https://drive.google.com/uc?export=view&id=11j9X4iwM8XNqMMfQ-9KbYUvHnigrGFTK" alt="reference-led-product-website-handoff updated" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/edge-cdp-visual-qa/commits/main"><img src="https://drive.google.com/uc?export=view&id=1ufZQwkcZm4OLcE-fxIxE9bkfjL53Q3zw" alt="edge-cdp-visual-qa published" width="100%"/></a><br>
-<a href="https://github.com/Hemant-beginner/agent-audit-recovery/commits/main"><img src="https://drive.google.com/uc?export=view&id=1Su8qF_4xCfeIKjfb0QhaNjcxJmYSW6Mf" alt="agent-audit-recovery published" width="100%"/></a>
+<a href="https://github.com/Hemant-beginner/skill-manager-landing-page/commits/main"><img src="assets/log-1.png" alt="skill-manager-landing-page published, Dec 16" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/agent-control-landing-page/commits/main"><img src="assets/log-2.png" alt="agent-control-landing-page published, Dec 16" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/life-os-installer/commits/main"><img src="assets/log-3.png" alt="life-os-installer published, Dec 13" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/portable-swarm-installer/commits/main"><img src="assets/log-4.png" alt="portable-swarm-installer published, Dec 13" width="100%"/></a><br>
+<a href="https://github.com/Hemant-beginner/portfolio-site/commits/main"><img src="assets/log-5.png" alt="portfolio-site published, Dec 12" width="100%"/></a>
 </p>
 
 ## Contribution Activity
-<p align="center"><a href="https://github.com/Hemant-beginner"><img src="https://drive.google.com/uc?export=view&id=1_GH5fGoTdiaB0uMzbVH1YF86P3n7-OkV" alt="Contribution activity, last year" width="100%"/></a></p>
+<p align="center"><a href="https://github.com/Hemant-beginner"><img src="assets/contrib.png" alt="Contribution activity, last year: 119 contributions, 24 active days" width="100%"/></a></p>
 
 ## Languages & Tools
 **Languages**
@@ -55,6 +55,7 @@
 <a href="https://kotlinlang.org"><img src="https://drive.google.com/uc?export=view&id=1nXWaTP4iMblrIwA2TY31NhkYCoMGBvne" alt="Kotlin" height="44"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://drive.google.com/uc?export=view&id=1GVOpPilEybXQdpdDPAYv8EKlfsOZs_QU" alt="HTML" height="44"/></a>
 </p>
+
 **Web**
 <p align="center">
 <a href="https://react.dev"><img src="https://drive.google.com/uc?export=view&id=1BmROGg0pdewvTWDvQ-PdloHM5w3nnpfs" alt="React" height="44"/></a>
@@ -64,17 +65,20 @@
 <a href="https://vite.dev"><img src="https://drive.google.com/uc?export=view&id=1LLVmTvZZ4BdBH_yAqqKseEeXvliCbgnf" alt="Vite" height="44"/></a>
 <a href="https://threejs.org"><img src="https://drive.google.com/uc?export=view&id=1D7nppT5SpvRzy8xexEzQUwgEaU_I5FM-" alt="Three.js" height="44"/></a>
 </p>
+
 **Desktop**
 <p align="center">
 <a href="https://tauri.app"><img src="https://drive.google.com/uc?export=view&id=17IJycd0a6cga98lkXJ8UgDHTbqnz_3YF" alt="Tauri" height="44"/></a>
 <a href="https://www.electronjs.org"><img src="https://drive.google.com/uc?export=view&id=1tenEgbUzPDw_drN_d3k27NXjvAxx4LFn" alt="Electron" height="44"/></a>
 </p>
+
 **AI coding tools**
 <p align="center">
 <a href="https://antigravity.google"><img src="https://drive.google.com/uc?export=view&id=1ctXMyCj65sihvj3U6uk_oibihGive7zi" alt="Antigravity" height="44"/></a>
 <a href="https://opencode.ai"><img src="https://drive.google.com/uc?export=view&id=14_S20pzVxznIU0NTrDb095JNHH1tmqAC" alt="OpenCode" height="44"/></a>
 <a href="https://ollama.com"><img src="https://drive.google.com/uc?export=view&id=1hLqwOnGeFw6u_Zq8Qs0voKYsKeejSprO" alt="Ollama" height="44"/></a>
 </p>
+
 **Everyday**
 <p align="center">
 <a href="https://git-scm.com"><img src="https://drive.google.com/uc?export=view&id=1H-3tywRtoHQqyK14Wucc-DSiN5MqD1Pg" alt="Git" height="44"/></a>
